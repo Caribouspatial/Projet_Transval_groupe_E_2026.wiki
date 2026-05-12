@@ -4,16 +4,16 @@
 3) Ne pas rester coincé dans son coin, nous sommes dix, demander de l'aide si besoin.
 
 ## Répartition:
-- Admin/Reseau: Noah, Audrey, Stefan.
-- DEV: Lucas: Emmanuel, Yonas.
-- Elec: Justin, Nicolas, Léo.
+- Admin/Reseau: Noah (Akamsudo), Audrey (Audreyyyyyyyyyy), Stefan ().
+- DEV: Lucas (lucas-Dsk), Emmanuel (manunar), Yonas (Yonas).
+- Elec: Justin (caribouspatial), Nicolas (NiZuuuu), Léo (Leo).
 (Cette répartition est une ébauche réaliste, au besoin nous seront ammené à aider d'autres départements!
 
 ## Communication:
 Intra groupe: Teams (canal de l'équipe) + Repository Github.
 extérieur: Teams (canal général) et Outlook
 
-Chaque memebre est responsable de sa participation active, le groupe se réserve le droit de signaler la non-participation d'un des membres.
+Chaque membre est responsable de sa participation active, le groupe se réserve le droit de signaler la non-participation d'un des membres.
 
 
 
