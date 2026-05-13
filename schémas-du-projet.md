@@ -17,7 +17,7 @@ Accès au ressource web par les guest, les machine PROD, R&D et appel venant d'i
 ### DNS:
 Liaison des ressources par nom au lieu d'une IP.
 
-<img width="800" alt="fluxDNS drawio" src="https://github.com/user-attachments/assets/88f84b4b-0b73-4409-883c-f4b6af2e81ac" />
+<img width="800" alt="fluxDNS drawio" src="https://github.com/user-attachments/assets/56ee5ebd-027e-44b2-ab02-1230afdd0d56" />
 
 ### DHCP:
 Distribution d'adresse ip pour les Vlan PROD et R&D.
