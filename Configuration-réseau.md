@@ -176,4 +176,31 @@ end
 enable  
 conf t  
 hostname SW-03  
-no ip domain-lookup
+no ip domain-lookup  
+spanning-tree mode pvst  
+spanning-tree extend system-id 
+ 
+interface FastEthernet0/1  
+switchport mode trunk 
+ 
+interface FastEthernet 0/2  
+switchport access vlan 20  
+switchport mode access 
+
+interface FastEthernet 0/4  
+switchport access vlan 20  
+switchport mode access  
+
+interface FastEthernet 0/24
+switchport access vlan 50  
+switchport mode access 
+
+line con 0  
+logging synchronous 
+line vty 0 4  
+login  
+line vty 5 15  
+login  
+
+
+
