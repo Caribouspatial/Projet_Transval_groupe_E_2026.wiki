@@ -1,5 +1,8 @@
 # Configuration réseau 
 
+<img width="1491" height="687" alt="image" src="https://github.com/user-attachments/assets/55e9e347-7b30-4e17-99fb-0b75ebe35456" />
+
+
 ## rt-01
 
 enable  
