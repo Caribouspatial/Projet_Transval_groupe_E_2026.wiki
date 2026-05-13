@@ -6,7 +6,7 @@
 
 
 ## Schéma réseau:
-<img width="800" alt="schéma_réseau drawio" src="https://github.com/user-attachments/assets/eec7717a-7e1b-4d65-a6f9-90242ad9b60f" />
+<img width="800" alt="schema_reseau" src="https://github.com/user-attachments/assets/cef4d0b2-e8d5-4c15-a3cb-9485687439ce" />
 
 ## Schémas de flux:
 ### HTTP/HTTPS:
