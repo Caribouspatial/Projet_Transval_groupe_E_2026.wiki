@@ -2,11 +2,11 @@
 <img width="800" alt="Schéma-Electronique" src="https://github.com/user-attachments/assets/5240d877-e52c-46c9-b55c-7af32273348f" />
 
 ## Schéma base de données:
-<img width="3791" height="7358" alt="image" src="https://github.com/user-attachments/assets/144d4686-9458-44c1-a947-02b49644278e" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/144d4686-9458-44c1-a947-02b49644278e" />
 
 
 ## Schéma réseau:
-<img width="1503" height="674" alt="schéma_réseau drawio" src="https://github.com/user-attachments/assets/eec7717a-7e1b-4d65-a6f9-90242ad9b60f" />
+<img width="800" alt="schéma_réseau drawio" src="https://github.com/user-attachments/assets/eec7717a-7e1b-4d65-a6f9-90242ad9b60f" />
 
 ## Schémas de flux:
 ### HTTP/HTTPS:
