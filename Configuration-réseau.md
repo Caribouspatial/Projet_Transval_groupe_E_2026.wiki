@@ -172,7 +172,7 @@ line con 0
 line vty 5 15  
 end  
 
-##SW-03  
+## SW-03  
 
 enable  
 conf t  
