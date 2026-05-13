@@ -1,6 +1,6 @@
 # Configuration réseau 
 
-<img width="1491" height="687" alt="image" src="https://github.com/user-attachments/assets/55e9e347-7b30-4e17-99fb-0b75ebe35456" />
+<img width="800" alt="schema_reseau" src="https://github.com/user-attachments/assets/bff75aa0-473f-4610-b92a-30803d62f864" />
 
 
 ## rt-01
