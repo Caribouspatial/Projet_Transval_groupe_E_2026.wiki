@@ -1,6 +1,6 @@
 # Nom de la WebApp
 
->  Eduquiz
+>  IoT Quiz
 
 ---
 
