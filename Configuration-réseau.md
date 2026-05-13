@@ -9,13 +9,13 @@ enable
 conf t  
 !internet  
 interface FastEthernet0/0  
-description WAN  
+!description WAN  
 ip address dhcp  
 ip nat outside  
 no shutdown  
  
 interface FastEthernet0/1  
-description INTRANET  
+!description INTRANET  
 ip address 192.168.0.254 255.255.255.252  
 ip nat inside  
 no shutdown  
@@ -173,6 +173,7 @@ line vty 5 15
 end  
 
 ##SW-03  
+
 enable  
 conf t  
 hostname SW-03  
