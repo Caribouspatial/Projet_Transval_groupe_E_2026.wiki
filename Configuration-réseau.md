@@ -2,7 +2,8 @@
 
 ## rt-01
 
-enable 
+enable  
+
 conf t
 !internet
 interface FastEthernet0/0
