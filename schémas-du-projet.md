@@ -3,6 +3,7 @@
 
 
 ## Schéma réseau:
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/3f5121ca-1c14-49f0-8a97-6c870fcba719" />
 
 ## Schémas de flux:
 ### HTTP/HTTPS:
