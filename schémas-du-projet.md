@@ -1,4 +1,4 @@
-## Schéma élecytronique:
+## Schéma électronique:
 <img width="800" alt="Schéma-Electronique" src="https://github.com/user-attachments/assets/5240d877-e52c-46c9-b55c-7af32273348f" />
 
 
